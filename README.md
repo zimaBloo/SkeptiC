@@ -11,14 +11,15 @@ One verdict comes back: what is weak, and how to fix it.**
 <img src="https://img.shields.io/badge/python-3.14-111316?style=flat-square&logo=python&logoColor=ece8e1" alt="Python 3.14">
 <img src="https://img.shields.io/badge/runs_logged_in-Inspect_AI-111316?style=flat-square" alt="Runs logged in Inspect AI">
 <img src="https://img.shields.io/badge/status-MSc_thesis,_in_progress-d2a657?style=flat-square" alt="Status: MSc thesis, in progress">
+<a href="https://youtu.be/qfyGttuDLfA"><img src="https://img.shields.io/badge/demo-6_min_video-111316?style=flat-square&logo=youtube&logoColor=ece8e1" alt="Demo video, 6 min"></a>
 
 </div>
 
 <br>
 
-<img src=".github/assets/run.png" alt="The run page: the idea at the top, the four critics in a band, the verdict at the bottom, with a stream flowing to the risk critic">
+<a href="https://youtu.be/qfyGttuDLfA"><img src=".github/assets/demo.png" alt="The run page, with a button to watch the demo video: the idea at the top, the four critics in a band, the verdict at the bottom, with a stream flowing to the risk critic"></a>
 
-<sub>A replay of a frontier run on [LunchLoop](ideas/lunchloop.md), a made-up test idea: three critics have answered, and Grok, the risk critic, is still writing. The whole run took 1:41 and cost $0.14.</sub>
+<sub>A replay of a frontier run on [LunchLoop](ideas/lunchloop.md), a made-up test idea: three critics have answered, and Grok, the risk critic, is still writing. The whole run took 1:41 and cost $0.14. Click the image for a [6-minute demo video](https://youtu.be/qfyGttuDLfA).</sub>
 
 SkeptiC is an MSc thesis project at the University of Helsinki, in the AI Engineering group. The thesis asks whether an AI critic of ideas can be trusted. So every issue a critic raises has to quote the idea, and every point in the verdict cites the issues behind it. Each run also keeps every prompt and model reply.
 
